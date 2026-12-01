@@ -8,6 +8,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0027-remove-element/) | Easy |
 | [0088-merge-sorted-array](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0088-merge-sorted-array/) | Easy |
+| [0283-move-zeroes](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0283-move-zeroes/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0410-split-array-largest-sum/) | Hard |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
@@ -26,6 +27,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0027-remove-element/) | Easy |
 | [0088-merge-sorted-array](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0088-merge-sorted-array/) | Easy |
+| [0283-move-zeroes](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0283-move-zeroes/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0557-reverse-words-in-a-string-iii](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
 ## Math
