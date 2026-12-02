@@ -35,6 +35,7 @@
 | ------- | ------- |
 | [0258-add-digits](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0258-add-digits/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
+| [2443-sum-of-number-and-its-reverse](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/2443-sum-of-number-and-its-reverse/) | Medium |
 | [2578-split-with-minimum-sum](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/2578-split-with-minimum-sum/) | Easy |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/3726-remove-zeros-in-decimal-representation/) | Easy |
 ## Simulation
@@ -111,4 +112,8 @@
 | ------- | ------- |
 | [0203-remove-linked-list-elements](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0203-remove-linked-list-elements/) | Easy |
 | [0206-reverse-linked-list](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0206-reverse-linked-list/) | Easy |
+## Enumeration
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2443-sum-of-number-and-its-reverse](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/2443-sum-of-number-and-its-reverse/) | Medium |
 <!---LeetCode Topics End-->
