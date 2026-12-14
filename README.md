@@ -96,6 +96,7 @@
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0190-reverse-bits](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0190-reverse-bits/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0389-find-the-difference](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0389-find-the-difference/) | Easy |
 ## Pigeonhole Principle
@@ -125,4 +126,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2443-sum-of-number-and-its-reverse](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/2443-sum-of-number-and-its-reverse/) | Medium |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0190-reverse-bits](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0190-reverse-bits/) | Easy |
 <!---LeetCode Topics End-->
