@@ -15,6 +15,7 @@
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1408-string-matching-in-an-array](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/1408-string-matching-in-an-array/) | Easy |
+| [2553-separate-the-digits-in-an-array](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
 | [2788-split-strings-by-separator](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/2788-split-strings-by-separator/) | Easy |
 | [3046-split-the-array](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/3046-split-the-array/) | Easy |
 ## Hash Table
@@ -49,6 +50,7 @@
 | ------- | ------- |
 | [0258-add-digits](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0258-add-digits/) | Easy |
 | [0415-add-strings](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0415-add-strings/) | Easy |
+| [2553-separate-the-digits-in-an-array](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/3726-remove-zeros-in-decimal-representation/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
