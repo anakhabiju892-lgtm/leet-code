@@ -3,15 +3,12 @@
  * @return {number}
  */
 var reverseBits = function(n) {
-    let result = 0;
+    var result = 0;
 
-    for (let i = 0; i < 32; i++) {
-        result = (result * 2) + (n % 2);
-        n = Math.floor(n / 2);
+    for (var i = 0; i < 32; i++) {
+        result = (result << 1) | (n & 1);
+        n = n >>> 1;
     }
 
-    return result;
-};
-
-console.log(reverseBits(43261596));
-console.log(reverseBits(2147483644));
+    return result >>> 0;
+}; 
