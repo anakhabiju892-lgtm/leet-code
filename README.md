@@ -11,6 +11,7 @@
 | [0088-merge-sorted-array](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0088-merge-sorted-array/) | Easy |
 | [0283-move-zeroes](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0283-move-zeroes/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [0349-intersection-of-two-arrays](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0410-split-array-largest-sum](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
@@ -22,6 +23,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0001-two-sum/) | Easy |
+| [0349-intersection-of-two-arrays](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0389-find-the-difference](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0389-find-the-difference/) | Easy |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [3046-split-the-array](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/3046-split-the-array/) | Easy |
@@ -34,6 +36,7 @@
 | [0283-move-zeroes](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0283-move-zeroes/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0344-reverse-string](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0344-reverse-string/) | Easy |
+| [0349-intersection-of-two-arrays](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0541-reverse-string-ii](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0541-reverse-string-ii/) | Easy |
 | [0557-reverse-words-in-a-string-iii](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
 ## Math
@@ -65,6 +68,7 @@
 | ------- | ------- |
 | [0035-search-insert-position](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0035-search-insert-position/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0287-find-the-duplicate-number/) | Medium |
+| [0349-intersection-of-two-arrays](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0410-split-array-largest-sum](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0410-split-array-largest-sum/) | Hard |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -95,6 +99,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0088-merge-sorted-array](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0088-merge-sorted-array/) | Easy |
+| [0349-intersection-of-two-arrays](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0389-find-the-difference](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0389-find-the-difference/) | Easy |
 | [2578-split-with-minimum-sum](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/2578-split-with-minimum-sum/) | Easy |
 ## Bit Manipulation
