@@ -13,6 +13,7 @@
 | [0287-find-the-duplicate-number](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0410-split-array-largest-sum](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0410-split-array-largest-sum/) | Hard |
+| [0442-find-all-duplicates-in-an-array](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0442-find-all-duplicates-in-an-array/) | Medium |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1408-string-matching-in-an-array](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/1408-string-matching-in-an-array/) | Easy |
@@ -25,6 +26,7 @@
 | [0001-two-sum](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0001-two-sum/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0389-find-the-difference](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0389-find-the-difference/) | Easy |
+| [0442-find-all-duplicates-in-an-array](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0442-find-all-duplicates-in-an-array/) | Medium |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [3046-split-the-array](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/3046-split-the-array/) | Easy |
 ## Two Pointers
@@ -101,6 +103,7 @@
 | [0088-merge-sorted-array](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0088-merge-sorted-array/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0389-find-the-difference](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0389-find-the-difference/) | Easy |
+| [0442-find-all-duplicates-in-an-array](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0442-find-all-duplicates-in-an-array/) | Medium |
 | [2578-split-with-minimum-sum](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/2578-split-with-minimum-sum/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
