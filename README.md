@@ -28,6 +28,7 @@
 | [0389-find-the-difference](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0389-find-the-difference/) | Easy |
 | [0442-find-all-duplicates-in-an-array](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0442-find-all-duplicates-in-an-array/) | Medium |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [3046-split-the-array](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/3046-split-the-array/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -95,6 +96,7 @@
 | [0541-reverse-string-ii](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0541-reverse-string-ii/) | Easy |
 | [0557-reverse-words-in-a-string-iii](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
 | [1408-string-matching-in-an-array](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/1408-string-matching-in-an-array/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2788-split-strings-by-separator](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/2788-split-strings-by-separator/) | Easy |
 | [3798-largest-even-number](https://github.com/anakhabiju892-lgtm/leet-code/tree/main/3798-largest-even-number/) | Easy |
 ## Sorting
